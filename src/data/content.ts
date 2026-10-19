@@ -59,10 +59,10 @@ export const GITHUB_PROJECTS: Project[] = [
     key: "north-loom",
     title: "North & Loom",
     tag: "Full-Stack Commerce · MERN",
-    desc: "A premium homeware storefront with product discovery, category filtering, search, wishlists, persistent carts and orders, JWT authentication, and a card-free test checkout.",
+    desc: "A premium MERN commerce application combining a customer storefront with JWT accounts, persistent carts, wishlists and test orders, plus a role-protected operations dashboard for products, inventory, revenue and order fulfilment.",
     stack: ["React", "TypeScript", "Express", "MongoDB"],
     github: "https://github.com/davimiza1/north-and-loom",
-    metric: { value: "MERN", label: "authenticated commerce workflow" },
+    metric: { value: "2-sided", label: "storefront and admin operations" },
   },
   {
     key: "orbit",
