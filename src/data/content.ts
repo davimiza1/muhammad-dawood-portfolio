@@ -27,7 +27,7 @@ export const STATS = [
   { value: 4, suffix: "+", label: "years building" },
   { value: 50, suffix: "+", label: "client projects" },
   { value: 21, suffix: "", label: "public repositories" },
-  { value: 9, suffix: "+", label: "live product demos" },
+  { value: 8, suffix: "+", label: "live product demos" },
 ];
 
 export type Project = {
@@ -119,7 +119,6 @@ export const GITHUB_PROJECTS: Project[] = [
     tag: "Shopify Storefront",
     desc: "An editorial Shopify 2.0 jewelry storefront: original brand direction, a full custom Liquid theme, and a responsive product catalog.",
     stack: ["Shopify 2.0", "Liquid", "JavaScript"],
-    live: "https://aster-vale-demo.myshopify.com/",
     github: "https://github.com/davimiza1/aster-vale-shopify-theme",
     metric: { value: "0", label: "Theme Check errors" },
   },
