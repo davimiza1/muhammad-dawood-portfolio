@@ -13,9 +13,11 @@ test("preserves the required portfolio identity and contact details", () => {
 test("includes the strongest recent projects with verified links", () => {
   assert.match(content, /title: "North & Loom"/);
   assert.match(content, /github\.com\/davimiza1\/north-and-loom/);
+  assert.match(content, /safe no-account demo/);
   assert.match(content, /title: "Orbit"/);
   assert.match(content, /orbit-project-management\.pages\.dev/);
   assert.match(content, /github\.com\/davimiza1\/orbit-project-management/);
+  assert.match(content, /one-click portfolio demo/);
   assert.match(content, /title: "AgencyDesk"/);
   assert.match(content, /github\.com\/davimiza1\/agencydesk/);
   assert.match(content, /title: "Dental Lead-to-Patient System"/);
