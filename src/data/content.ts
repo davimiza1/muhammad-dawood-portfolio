@@ -26,7 +26,7 @@ export const BRAND = {
 export const STATS = [
   { value: 4, suffix: "+", label: "years building" },
   { value: 50, suffix: "+", label: "client projects" },
-  { value: 21, suffix: "", label: "public repositories" },
+  { value: 20, suffix: "+", label: "public repositories" },
   { value: 8, suffix: "+", label: "live product demos" },
 ];
 

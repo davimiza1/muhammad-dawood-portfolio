@@ -6,7 +6,7 @@ const content = await readFile(new URL("../src/data/content.ts", import.meta.url
 
 test("preserves the required portfolio identity and contact details", () => {
   assert.match(content, /email: "dawoodbiulds@gmail\.com"/);
-  assert.match(content, /value: 21, suffix: "", label: "public repositories"/);
+  assert.match(content, /value: 20, suffix: "\+", label: "public repositories"/);
   assert.match(content, /value: 8, suffix: "\+", label: "live product demos"/);
 });
 
